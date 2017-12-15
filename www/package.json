@@ -43,7 +43,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "start": "gatsby develop",
-    "build": "gatsby build"
+    "start": "node init && gatsby develop",
+    "build": "node init && gatsby build"
   }
 }
